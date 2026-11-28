@@ -6,6 +6,7 @@ import 挂载账 from "./pages/挂载账.jsx";
 import 传播台 from "./pages/传播台.jsx";
 import 忙点闸 from "./pages/忙点闸.jsx";
 import 载界验 from "./pages/载界验.jsx";
+import 冻结页 from "./pages/冻结页.jsx";
 
 const 链 = [
   ["/", "入口"],
@@ -13,6 +14,7 @@ const 链 = [
   ["/挂载账", "挂载账"],
   ["/传播台", "传播台"],
   ["/忙点闸", "忙点闸"],
+  ["/冻结页", "冻结页"],
   ["/载界验", "载界验"],
 ];
 
@@ -23,7 +25,7 @@ export default function App() {
         <div>
           <div className="侧英">Mountbay · OS</div>
           <h1 className="侧名">载<span>界</span></h1>
-          <p className="侧骨">挂载申请后设传播；忙点占用时卸载失败闭，释放后再卸；名空间可见性可核对。</p>
+          <p className="侧骨">挂载申请后设传播；忙点占用时卸载失败闭，释放后再卸；名空间冻结中申请只入 fq- 队列，解冻按序物化，冻结窗已挂增量恒为 0。</p>
         </div>
         <nav className="侧导">
           {链.map(([to, l]) => (
@@ -41,6 +43,7 @@ export default function App() {
           <Route path="/挂载账" element={<挂载账 />} />
           <Route path="/传播台" element={<传播台 />} />
           <Route path="/忙点闸" element={<忙点闸 />} />
+          <Route path="/冻结页" element={<冻结页 />} />
           <Route path="/载界验" element={<载界验 />} />
         </Routes>
       </main>

@@ -157,3 +157,21 @@ button:disabled { opacity: 0.5; cursor: not-allowed; }
   background: rgba(14, 22, 24, 0.55);
 }
 .格 b { display: block; font-size: 1.4rem; font-family: var(--display); color: var(--path); }
+
+/* 冻结灯：颜色由后端冻结灯光色直接写入，同源于核证 */
+.灯 {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 0.4rem;
+  vertical-align: middle;
+  box-shadow: 0 0 6px currentColor;
+}
+.牌 h3 {
+  margin: 1rem 0 0.4rem;
+  font-family: var(--display);
+  font-size: 0.95rem;
+  color: var(--mute);
+  letter-spacing: 0.04em;
+}
